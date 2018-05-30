@@ -1,11 +1,11 @@
 # Tumblr Design Documents
 
-[Routes](routes)
+* [Routes](routes)
 
-[Sample State](sample-state)
+* [Sample State](sample-state)
 
-[MVP List](mvp-list)
+* [MVP List](mvp-list)
 
-[Database Schema](database-schema)
+* [Database Schema](database-schema)
 
-[Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
+* [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
