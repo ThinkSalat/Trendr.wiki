@@ -21,15 +21,15 @@
             * new post
 
 # Main Feed
-*App
-  *Search/Nav
-     *Search
-     * Main Nav
-  *Main Content
-     *profile photos
-     *posts nav
-     *Main Content/Feed
-  *Sidebar
+* App
+    * Search / Nav
+        * Search
+        * Main Nav
+    * Main Content
+        * Profile Photos
+        * Post Nav
+        * Main Content/Feed
+    * Sidebar
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%201.png)
 
 # Session 
