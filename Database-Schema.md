@@ -60,10 +60,18 @@ author_id | integer | not null, unique true
 user_id | integer | not null, unique true
 post_id | integer | not null, unique true
 description | string |
+
 ## Collections
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
+id | integer | not null, unique true
 user_id | integer | not null, unique true
-post_id | integer | not null, unique true
-collection_name | string | not,null unique true in scope (user)
+collection_name | string | not,null unique true in scope (user_id)
+
+## Collection Posts
+
+| Column        | Data Type     | Details       |  
+| ------------- | ------------- | ------------- |
+collection_id | integer | not null, unique true
+post_id | integer | not null, unique true in scope (collection_id)
