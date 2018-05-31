@@ -36,8 +36,25 @@
           * chat
           * audio
           * video
+        * New Post Modal (Popup when from post nav)
+          * post modal header
+          * post form
+          * post tags
+          * form buttons
         * Main Content/Feed
+          * avatar
+          * post container
+            * post header
+            * post media
+            * post author link
+            * post description
+            * post bottom nav
     * Sidebar
+      * user list
+      * other content
+    * sidebar footer
+
+
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%201.png)
 
 # Session 
