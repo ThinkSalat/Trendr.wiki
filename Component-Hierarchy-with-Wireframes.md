@@ -1,5 +1,9 @@
 # Functional Component Hierarchy
 
+*test
+  *nest
+    *rest
+
 * Root
     * App
         * Search bar / Nav Bar
