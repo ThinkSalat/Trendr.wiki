@@ -1,8 +1,8 @@
 # Functional Component Hierarchy
 
-*test
-  *nest
-    *rest
+* test
+  * nest
+    * rest
 
 * Root
     * App
