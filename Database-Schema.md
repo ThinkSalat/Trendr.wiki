@@ -59,7 +59,7 @@ post_id | integer | not null, unique true
 author_id | integer | not null, unique true
 user_id | integer | not null, unique true
 post_id | integer | not null, unique true
-
+description | string |
 ## Collections
 
 | Column        | Data Type     | Details       |  
