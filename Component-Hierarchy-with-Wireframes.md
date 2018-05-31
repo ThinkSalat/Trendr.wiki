@@ -1,9 +1,5 @@
 # Functional Component Hierarchy
 
-* test
-  * nest
-    * rest
-
 * Root
     * App
         * Search bar / Nav Bar
@@ -31,7 +27,15 @@
         * Main Nav
     * Main Content
         * Profile Photos
-        * Post Nav
+          * on Hover: Profile Popover
+        * Create Post Nav
+          * text
+          * photo
+          * quote 
+          * link
+          * chat
+          * audio
+          * video
         * Main Content/Feed
     * Sidebar
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%201.png)
