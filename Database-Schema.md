@@ -25,6 +25,7 @@ avatar_url | string | default (blank profile image)
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true
+title | string | optional
 user_id | integer | not null
 type | string | not null
 description | string | 
