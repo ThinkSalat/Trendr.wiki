@@ -56,3 +56,15 @@ Collections will be list of user collections with collection name, description, 
 * `GET /api/collection/:collection_id/collection_posts` - get all posts from collection
 * `POST /api/collection/:collection_id/collection_posts` - add post to collection
 * `DELETE /api/collection/:collection_id/collection_posts` -delete a post from collection
+
+### `tags`
+
+* `GET /api/tags` - get all tags for post or collection
+* `POST /api/tags` - create new tag
+* `DELETE /api/tags/:tag_id` - delete tag
+
+### `taggings`
+
+* `GET /api/taggings` - get all taggings for a post or collection
+* `POST /api/taggings`- add tag to a post or collection
+* `DELETE /api/taggings/:tagging_id` - remove tag from post or collection
