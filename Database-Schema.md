@@ -69,6 +69,7 @@ description | string |
 id | integer | not null, unique true
 user_id | integer | not null, unique true
 collection_name | string | not,null unique true in scope (user_id)
+description | string | optional 
 
 ## Collection Posts
 
