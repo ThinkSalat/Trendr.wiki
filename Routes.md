@@ -1,13 +1,13 @@
 # Routes
 ## Frontend Routes
-/ (splash screen/main feed
-/user/:user_id
-/user/likes
-/user/collections
-/user/collection/:collection_id
-/user/:user_id/followers
-/user/:user_id/following
-/post/:post_id/:post_title
+* / (splash screen/main feed
+* /user/:user_id
+* /user/likes
+* /user/collections
+* /user/collection/:collection_id
+* /user/:user_id/followers
+* /user/:user_id/following
+* /post/:post_id/:post_title
 
 users - tumblr does subdomains -- username.tumblr.com. This may not work with heroku. The following will be used for development.
 
