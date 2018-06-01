@@ -79,3 +79,6 @@
 * Main Content
     * Modal goes over post nav, pushing down main content
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%204.png)
+
+# Media Modal
+![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/media%20modal.png)
