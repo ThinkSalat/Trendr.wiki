@@ -16,7 +16,7 @@ session_token | string | not null, unique true
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-user id | integer | not null, unique true
+user id | integer | not null, unique true, indexed, foreign key (references users)
 description | string | 
 avatar_url | string | default (blank profile image)
 
@@ -38,7 +38,7 @@ image_url | string |
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-post_id | integer | not null
+post_id | integer | not null, indexed, foreign key (references posts)
 image_url | string | not null
 
 ## UserFollows
@@ -46,25 +46,25 @@ image_url | string | not null
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-folling_id | integer | not null, unique true
-followed_id | integer | not null, unique true
+following_id | integer | not null, unique true, indexed, foreign key (references users, person following the other user)
+followed_id | integer | not null, unique true, indexed, foreign key (references users, the person being followed)
 
 ## Likes
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-user_id | integer | not null, unique true
-post_id | integer | not null, unique true
+user_id | integer | not null, unique true, indexed, foreign key (references user who liked post)
+post_id | integer | not null, unique true, indexed, foreign key (references posts)
 
 ## Reblogs
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-author_id | integer | not null, unique true
-user_id | integer | not null, unique true
-post_id | integer | not null, unique true
+author_id | integer | not null, unique true, indexed, foreign key (references users, original poster of material)
+user_id | integer | not null, unique true, indexed, foreign key (references users, person who reblogged)
+post_id | integer | not null, unique true, indexed, foreign key (references posts)
 description | string |
 
 ## Collections
@@ -72,7 +72,7 @@ description | string |
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-user_id | integer | not null, unique true
+user_id | integer | not null, unique true, indexed, foreign key (references users)
 collection_name | string | not,null unique true in scope (user_id)
 description | string | optional 
 
@@ -81,8 +81,8 @@ description | string | optional
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-collection_id | integer | not null, unique true
-post_id | integer | not null, unique true in scope (collection_id)
+collection_id | integer | not null, unique true, indexed, foreign key (references collections)
+post_id | integer | not null, unique true in scope (collection_id), indexed, foreign key (references posts)
 
 
 ## tags
@@ -91,7 +91,7 @@ post_id | integer | not null, unique true in scope (collection_id)
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
 name | string | not null, unique
-
+(tags deleted when not in use)
 
 ## taggings
 
