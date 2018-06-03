@@ -4,6 +4,7 @@
     * App
         * Search bar / Nav Bar
         * Main Content
+          * Feed
           * Side Bar
 
 
