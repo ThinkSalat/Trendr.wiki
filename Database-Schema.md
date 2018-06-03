@@ -10,15 +10,19 @@ email | string | not null, unique true
 password_digest | string | not null, unique true
 session_token | string | not null, unique true
 
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
 ## User profile
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 id | integer | not null, unique true, primary key
-user id | integer | not null, unique true, indexed, foreign key (references users)
+user_id | integer | not null, unique true, indexed, foreign key (references users)
 description | string | 
 avatar_url | string | default (blank profile image)
+
+* index on `user_id, unique: true`
 
 ## Posts 
 (can have many post medias)
@@ -32,6 +36,9 @@ type | string | not null
 description | string | 
 image_url | string | 
 
+* index on `user_id`
+
+
 ## PostMedia 
 (belongs_to post)
 
@@ -41,6 +48,8 @@ id | integer | not null, unique true, primary key
 post_id | integer | not null, indexed, foreign key (references posts)
 image_url | string | not null
 
+* index on `post_id`
+
 ## UserFollows
 
 | Column        | Data Type     | Details       |  
@@ -49,6 +58,11 @@ id | integer | not null, unique true, primary key
 following_id | integer | not null, unique true, indexed, foreign key (references users, person following the other user)
 followed_id | integer | not null, unique true, indexed, foreign key (references users, the person being followed)
 
+* index on `follower_id`
+* index on `folloing_id`
+* index on `[follower_id, following_id], unique: true`
+
+
 ## Likes
 
 | Column        | Data Type     | Details       |  
@@ -56,6 +70,11 @@ followed_id | integer | not null, unique true, indexed, foreign key (references 
 id | integer | not null, unique true, primary key
 user_id | integer | not null, unique true, indexed, foreign key (references user who liked post)
 post_id | integer | not null, unique true, indexed, foreign key (references posts)
+
+* index on `user_id`
+* index on `post_id`
+* index on `[user_id, post_id], unique: true`
+
 
 ## Reblogs
 
@@ -67,6 +86,9 @@ user_id | integer | not null, unique true, indexed, foreign key (references user
 post_id | integer | not null, unique true, indexed, foreign key (references posts)
 description | string |
 
+* index on `user_id`
+* index on `post_id`
+
 ## Collections
 
 | Column        | Data Type     | Details       |  
@@ -76,6 +98,9 @@ user_id | integer | not null, unique true, indexed, foreign key (references user
 collection_name | string | not,null unique true in scope (user_id)
 description | string | optional 
 
+* index on `user_id`
+
+
 ## Collection Posts
 
 | Column        | Data Type     | Details       |  
@@ -83,6 +108,12 @@ description | string | optional
 id | integer | not null, unique true, primary key
 collection_id | integer | not null, unique true, indexed, foreign key (references collections)
 post_id | integer | not null, unique true in scope (collection_id), indexed, foreign key (references posts)
+
+* index on `collection_id`
+* index on `post_id`
+* index on `[collection_id, post_id], unique: true`
+
+
 
 
 ## tags
@@ -100,5 +131,7 @@ name | string | not null, unique
 id | integer | not null, primary key
 tag_id | integer | not null, unique in scope (post_id), indexed, foreign key (references tags)
 post_id | integer | not null, unique in scope (tag_id), indexed, foreign key (references posts)
-
+* index on `tag_id`
+* index on `post_id`
+* index on `[tag_id, post_id], unique: true`
 
