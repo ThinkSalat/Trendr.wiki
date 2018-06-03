@@ -1,19 +1,19 @@
-- [ ] New account creation, login, and guest/demo login
-- [ ] A production README (NB: check out the sample production README -- you'll write this later)
-- [ ] Hosting on Heroku
-- [ ] Posts form for various post 
+#### - [ ] New account creation, login, and guest/demo login
+#### - [ ] A production README (NB: check out the sample production README -- you'll write this later)
+#### - [ ] Hosting on Heroku
+#### - [ ] Posts form for various post 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-- [ ] Feed
+#### - [ ] Feed
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-- [ ] Follows
+#### - [ ] Follows
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-- [ ] Likes
+#### - [ ] Likes
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
