@@ -1,6 +1,6 @@
 # Tumblr Design Documents
 
-[Tumblr page!](not implemented yet)
+[Tumblr page!](tumblr.com)
 
 * [Routes](routes)
 * [Sample State](sample-state)
