@@ -1,19 +1,19 @@
-1. New account creation, login, and guest/demo login
-2. A production README (NB: check out the sample production README -- you'll write this later)
-3. Hosting on Heroku
-4. Posts form for various post types
+- [ ] New account creation, login, and guest/demo login
+- [ ] A production README (NB: check out the sample production README -- you'll write this later)
+- [ ] Hosting on Heroku
+- [ ] Posts form for various post 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-5. Feed
+- [ ] Feed
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-6. Follows
+- [ ] Follows
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-7. Likes
+- [ ] Likes
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
