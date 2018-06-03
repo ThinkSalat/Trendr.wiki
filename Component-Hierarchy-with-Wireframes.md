@@ -55,8 +55,7 @@
       * other content
     * sidebar footer
 
-
-![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%201.png)
+![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/Main%20Feed.png)
 
 # Session 
 
