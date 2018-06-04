@@ -92,7 +92,7 @@
 
 ***
 
-![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/quick%20compose%20modal.png)
+![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes/quick%20compose%20modal.png)
 
 # Create Post Modal
 
