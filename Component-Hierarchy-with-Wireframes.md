@@ -57,13 +57,6 @@
 
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/Main%20Feed.png)
 
-# Session 
-
-* Session
-    * Search bar
-    * Login Modal
-    * Footer
-![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%202.png)
 
 # Sign in/ Sign up
 
@@ -71,7 +64,12 @@
     * Search bar
     * Login Modal
     * Footer
-![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%203.png)
+
+***
+ ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/Session.png)
+
+# Quick Compose Modal
+![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/quick%20compose%20modal.png)
 
 # Create Post Modal
 
