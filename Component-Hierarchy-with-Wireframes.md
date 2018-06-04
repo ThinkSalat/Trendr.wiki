@@ -101,10 +101,10 @@
     * Modal goes over post nav, pushing down main content
 
 ***
-![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes/media%20modal.png
+![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes/create%20post%20modal.png)
 
 # Media Modal
 
 ***
 
-![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/media%20modal.png)
+![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes/media%20modal.png)
