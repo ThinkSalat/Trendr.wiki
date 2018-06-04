@@ -7,6 +7,18 @@
             * Navbar
         * Main Content
             * Feed
+                * New Post Bar
+                    * New Post Bar Buttons
+                * Avatars
+                * Posts
+                    * Post header
+                    * Post Media
+                    * Post description
+                    * Post bottom nav
+                        * notes
+                        * comment
+                        * reblog
+                        * like
             * Sidebar
                 * Sidebar Footer
 
@@ -59,6 +71,8 @@
       * other content
     * sidebar footer
 
+***
+
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/Main%20Feed.png)
 
 
@@ -75,6 +89,9 @@
 # Quick Compose Modal
 * Quick Compose Nav
   * Quick Compose Nav Items
+
+***
+
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/quick%20compose%20modal.png)
 
 # Create Post Modal
@@ -82,7 +99,13 @@
 *Main Content
 * Main Content
     * Modal goes over post nav, pushing down main content
+
+***
+
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Web%201920%20%E2%80%93%204.png)
 
 # Media Modal
+
+***
+
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/media%20modal.png)
