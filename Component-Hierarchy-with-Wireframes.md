@@ -69,6 +69,8 @@
  ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/Session.png)
 
 # Quick Compose Modal
+* Quick Compose Nav
+  * Quick Compose Nav Items
 ![](https://raw.githubusercontent.com/ThinkSalat/Tumblr-Full-Stack-Clone/master/Documents/Wireframes%20Balsamiq/quick%20compose%20modal.png)
 
 # Create Post Modal
