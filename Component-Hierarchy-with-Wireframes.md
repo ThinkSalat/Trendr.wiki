@@ -2,10 +2,14 @@
 
 * Root
     * App
-        * Search bar / Nav Bar
+        * Header
+            * Searchbar
+            * Navbar
         * Main Content
-          * Feed
-          * Side Bar
+            * Feed
+            * Sidebar
+                * Sidebar Footer
+
 
 
 # NavBar
