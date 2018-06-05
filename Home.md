@@ -10,6 +10,6 @@ There's a large art scene on Tumblr, which I'll be populating Tremr with. A trem
 
 * [Routes](routes)
 * [State Shape](state-shape)
-* [MVP List](mvp-list)
+* [MVP List](tremr-mvp-list)
 * [Database Schema](database-schema)
 * [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
