@@ -13,7 +13,7 @@
 
 users - tumblr does subdomains -- username.tumblr.com. This may not work with heroku so the above will be used for development
 
-Post can be alternatively accessed like so /user/:user_id/post/:post_id
+Post can be alternatively accessed like so /user/:userId/post/:postId
 this will use user's profile as backdrop as opposed to main feed
 
 Searching: /search/:query (will search blogs, considering often-used tags in posts, likes, followers)
