@@ -5,8 +5,8 @@
         * Header - needs container for searchbar and navbar
             * Searchbar
             * Navbar
-        * Main Content - needs container
-            * Feed
+        * Main Content
+            * Feed - needs container
                 * New Post Bar - needs container
                     * New Post Bar Buttons
                 * Avatars
