@@ -2,14 +2,14 @@
 ## Frontend Routes
 * `/` (splash screen/main feed)
 * `/search/:query`
-* `/user/:user_id` - user profile/user posts feed
-* `/user/:user_id/likes` - all posts liked by user
-* `/user/:user_id/collections` - all collections curated by :user_id
-* `/user/:user_id/collection/:collection_id` - collection curated by :user_id
-* `/user/:user_id/followers` - see who is following :user_id
-* `/user/:user_id/following` - see who :user_id is following
-* `/post/:post_id/:post_title` - view post
-* `/new/:post_type` - create new post of type :post_type
+* `/user/:userId` - user profile/user posts feed
+* `/user/:userId/likes` - all posts liked by user
+* `/user/:userId/collections` - all collections curated by :userId
+* `/user/:userId/collection/:collectionId` - collection curated by :userId
+* `/user/:userId/followers` - see who is following :userId
+* `/user/:userId/following` - see who :userId is following
+* `/post/:postId/:postTitle` - view post
+* `/new/:postType` - create new post of type :postType
 
 users - tumblr does subdomains -- username.tumblr.com. This may not work with heroku so the above will be used for development
 
