@@ -1,21 +1,21 @@
 # Functional Component Hierarchy
 
-* Root
+* Root - wrap with Provider and hashRouter
     * App
-        * Header
+        * Header - needs container for searchbar and navbar
             * Searchbar
             * Navbar
-        * Main Content
+        * Main Content - needs container
             * Feed
-                * New Post Bar
+                * New Post Bar - needs container
                     * New Post Bar Buttons
                 * Avatars
                 * Posts
                     * Post header
                     * Post Media
                     * Post description
-                    * Post bottom nav
-                        * notes
+                    * Post bottom nav - needs container for dispatching like, reblog and commentes
+                        * notes - needs container for getting all notes on a post (could use include and send in with ajax req for post)
                         * comment
                         * reblog
                         * like
