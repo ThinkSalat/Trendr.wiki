@@ -20,6 +20,8 @@ First draft: photos, gifs, text, quotes, links
 second draft: photosets
 third draft: audio, video
 
+has_many post_media
+
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 `id` | integer | not null, unique true, primary key
@@ -33,6 +35,7 @@ third draft: audio, video
 `video_url` | string | if type is video 
 * index on `user_id`
 
+if type === photoset, include corresponding photos from postmedia
 
 ## `PostMedia` 
 (belongs_to post)
