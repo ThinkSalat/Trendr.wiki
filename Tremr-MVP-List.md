@@ -62,3 +62,4 @@ Tremr is a pixel perfect clone of Tumblr, a site for users to create and share p
 
 * Bonus: Reblog 
 * Bonus: User show page (blog)
+* Bonus: Search
