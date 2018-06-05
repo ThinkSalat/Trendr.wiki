@@ -10,7 +10,6 @@
 `password_digest` | string | not null, unique true
 `session_token` | string | not null, unique true
 `description` | string | 
-`avatar_url` | string | default (blank profile image)
 `private_posts` | bool | default false
 `private_likes` | bool | default true
 `private_followers` | bool | default true
