@@ -9,20 +9,11 @@ id | integer | not null, unique true, primary key
 email | string | not null, unique true
 password_digest | string | not null, unique true
 session_token | string | not null, unique true
-
-* index on `username, unique: true`
-* index on `session_token, unique: true`
-
-## User profile
-
-| Column        | Data Type     | Details       |  
-| ------------- | ------------- | ------------- |
-id | integer | not null, unique true, primary key
-user_id | integer | not null, unique true, indexed, foreign key (references users)
 description | string | 
 avatar_url | string | default (blank profile image)
 
-* index on `user_id, unique: true`
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
 ## Posts 
 (can have many post medias)
