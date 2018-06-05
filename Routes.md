@@ -41,6 +41,7 @@ Collections will be list of user collections with collection name, description, 
 
 * `POST /api/likes` - like a post
 * `DELETE /api/likes` - unlike a post
+* `GET /api/likes` - get all likes from particular user
 
 ### `follows`
 * `POST /api/follows` - follow a user
