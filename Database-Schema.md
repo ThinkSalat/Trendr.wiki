@@ -11,6 +11,10 @@
 `session_token` | string | not null, unique true
 `description` | string | 
 `avatar_url` | string | default (blank profile image)
+`private_posts` | bool | default false
+`private_likes` | bool | default true
+`private_followers` | bool | default true
+`private_followings` | bool | default true
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
@@ -33,6 +37,7 @@ has_many post_media
 `link_url` | string | used if type is link
 `audio_url` | string | if type is audio
 `video_url` | string | if type is video 
+`private` | bool | based on user preferences
 * index on `user_id`
 
 Alternatively, may have one url called `content_url`, and frontend will use `type` to decide how to render the url
@@ -57,7 +62,7 @@ if type === photoset, include corresponding photos from postmedia
 `id` | integer | not null, unique true, primary key
 `following_id` | integer | not null, unique true, indexed, foreign key (references users, person following the other user)
 `followed_id` | integer | not null, unique true, indexed, foreign key (references users, the person being followed)
-
+`private` | bool | based on user preferences
 * index on `follower_id`
 * index on `folloing_id`
 * index on `[follower_id, following_id], unique: true`
@@ -70,7 +75,7 @@ if type === photoset, include corresponding photos from postmedia
 `id` | integer | not null, unique true, primary key
 `user_id` | integer | not null, unique true, indexed, foreign key (references user who liked post)
 `post_id` | integer | not null, unique true, indexed, foreign key (references posts)
-
+`private` | bool | based on user preferences
 * index on `user_id`
 * index on `post_id`
 * index on `[user_id, post_id], unique: true`
@@ -97,7 +102,7 @@ if type === photoset, include corresponding photos from postmedia
 `user_id` | integer | not null, unique true, indexed, foreign key (references users)
 `collection_name` | string | not,null unique true in scope (user_id)
 `description` | string | optional 
-
+`private` | bool | based on user preferences
 * index on `user_id`
 
 
@@ -108,6 +113,7 @@ if type === photoset, include corresponding photos from postmedia
 `id` | integer | not null, unique true, primary key
 `collection_id` | integer | not null, unique true, indexed, foreign key (references collections)
 `post_id` | integer | not null, unique true in scope (collection_id), indexed, foreign key (references posts)
+`private` | bool | based on user preferences
 
 * index on `collection_id`
 * index on `post_id`
