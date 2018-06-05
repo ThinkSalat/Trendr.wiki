@@ -33,10 +33,6 @@ has_many post_media
 `user_id` | integer | not null
 `type` | string | not null | photos, gifs, photosets, text, quotes, links, audio, video
 `description` | string | 
-`image_url` | string |  used if sharing only one image or gif, if sharing multiple, delegates to postMedias
-`link_url` | string | used if type is link
-`audio_url` | string | if type is audio
-`video_url` | string | if type is video 
 `private` | bool | based on user preferences
 * index on `user_id`
 
@@ -51,7 +47,8 @@ if type === photoset, include corresponding photos from postmedia
 | ------------- | ------------- | ------------- |
 `id` | integer | not null, unique true, primary key
 `post_id` | integer | not null, indexed, foreign key (references posts)
-`image_url` | string | not null
+`media_type` | string | not null
+`media_url` | string | not null
 
 * index on `post_id`
 
