@@ -35,6 +35,8 @@ has_many post_media
 `video_url` | string | if type is video 
 * index on `user_id`
 
+Alternatively, may have one url called `content_url`, and frontend will use `type` to decide how to render the url
+
 if type === photoset, include corresponding photos from postmedia
 
 ## `PostMedia` 
