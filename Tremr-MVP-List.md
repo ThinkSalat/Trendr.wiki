@@ -25,7 +25,7 @@ Tremr is a pixel perfect clone of Tumblr, a site for users to create and share p
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
   * I'll use Tumblr API to seed database with assorted blogs
-#### 5. Feed   **(2 days Tuesday-Thursday June 5-7)**
+#### 5. Feed   **(3 days Tuesday-Friday June 5-8)**
 * Feed will show posts from users followed by the currently logged in user in order of date created 
   * User's avatar will show up to left of post
 * Sidebar will show relevant information to user:
