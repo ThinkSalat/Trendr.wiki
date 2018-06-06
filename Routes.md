@@ -3,6 +3,7 @@
 * `/` (splash screen/main feed)
 * `/search/:query`
 * `/user/:userId` - user profile/user posts feed
+* `/user/:userId/update` - update profile
 * `/user/:userId/likes` - all posts liked by user
 * `/user/:userId/collections` - all collections curated by :userId
 * `/user/:userId/collection/:collectionId` - collection curated by :userId
