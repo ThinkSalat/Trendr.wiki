@@ -1,5 +1,5 @@
-### Tremr: 
-Tremr is a pixel perfect clone of Tumblr, a site for users to create and share posts with their followers. A post can be any type of media, but popular ones are animated gifs and photosets. A user can also comment, like and reblog posts. When reblogging, a user can add their own description to the post, much like Twitter retweets.
+### Trendr: 
+Trendr is a pixel perfect clone of Tumblr, a site for users to create and share posts with their followers. A post can be any type of media, but popular ones are animated gifs and photosets. A user can also comment, like and reblog posts. When reblogging, a user can add their own description to the post, much like Twitter retweets.
 
 #### 1. New account creation, login, and guest/demo login **(2 day Tuesday-Wednesday June 5th-6th)**
 * if not logged in:
