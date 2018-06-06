@@ -9,6 +9,7 @@
 `email` | string | not null, unique true
 `password_digest` | string | not null, unique true
 `session_token` | string | not null, unique true
+`title` | string | 
 `description` | string | 
 `private_posts` | bool | default false
 `private_likes` | bool | default true
