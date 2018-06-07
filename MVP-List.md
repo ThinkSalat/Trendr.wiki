@@ -13,14 +13,14 @@ Trendr is a pixel perfect clone of Tumblr, a site for users to create and share 
   * first draft: user can utilize all site functionality
   * second draft: users have their own blog page (users/:userId)
   * third draft: users can only view public or followed blogs/posts
-#### 2. Posts form for various post   **(2.5 days Thursday-Sunday June 7-11)**
+#### 2. Posts form for various post   **(3 days Thursday-Saturday June 7-9)**
 * First draft will be Gifs and photos, second will be photosets, third will be all other types of media
 * Each post has an author, media, description, and includes a navbar at the bottom for reblogging, commenting, and likes
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
   * I'll use Tumblr API to seed database with assorted blogs
-#### 3. Feed   **(3 days Tuesday-Friday June 5-8)**
+#### 3. Feed   **(3 days Saturday-Monday June 9-11)**
 * Feed will show posts from users followed by the currently logged in user in order of date created 
   * User's avatar will show up to left of post
 * Sidebar will show relevant information to user:
@@ -36,7 +36,7 @@ Trendr is a pixel perfect clone of Tumblr, a site for users to create and share 
   * Guest user will automatically follow specifically curated blogs populated from Tumblr's API
   * First draft: new users will automatically follow specific blogs to show off aspects of site
   * second draft: New Users will be prompted with the choice to follow selected blogs on first login
-#### 4. Follows  **(1/4 day Weekend of June 10-11)** 
+#### 4. Follows  **(1/4 day Monday or Tuesday 11, 12)** 
 * List of all users the currently logged in user is following
 * another list of all users currently following the currently logged in user
 * Adequate styling
@@ -47,7 +47,7 @@ Trendr is a pixel perfect clone of Tumblr, a site for users to create and share 
 * users will be able to see who they follow
 * second draft: users will be able to make these private
 
-#### 5. Likes    **(1/4 day Weekend of June 10-11)**
+#### 5. Likes    **(1/2 day Monday or Tuesday 11, 12)**
 * user can see all posts that they've liked
 * first draft: these will only be available to currently logged in user
 * second draft: the user can specify to have these private, allow followers to see, or allow them to be public
