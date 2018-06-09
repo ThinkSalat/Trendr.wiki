@@ -31,7 +31,7 @@ has_many post_media
 `id` | integer | not null, unique true, primary key
 `title` | string | optional
 `user_id` | integer | not null
-`type` | string | not null | photos, gifs, photosets, text, quotes, links, audio, video
+`post_type` | string | not null | photos, gifs, photosets, text, quotes, links, audio, video
 `description` | string | 
 `private` | bool | based on user preferences
 * index on `user_id`
