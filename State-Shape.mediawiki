@@ -141,7 +141,14 @@
     loading: true/false
   },
   session: {
-    session_token: "aslfjwr309fbefu",
-    current_user_id: 1
+    id: 1,
+    currentUser: {
+      id: 400100,
+      title: 'gettin shwifty on C-750',
+      avatar_url: 'rick_shmanchez_2934ev8h92kv.jiff',
+      email: 'sweet_plumbi_galore@yahoogle.com',
+      description: "*buuuRRRUURP*",
+      username: "PickleRick1"
+    }
   }
 }
