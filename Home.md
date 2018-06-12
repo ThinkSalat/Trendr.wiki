@@ -6,7 +6,7 @@
 There's a large art scene on Tumblr, which I'll be populating Trendr with.
 
 
-[Trendr page! (just a link to Tumblr for now)](tumblr.com)
+[Trendr page!](trendr.thinksalat.com)
 
 * [Routes](routes)
 * [State Shape](state-shape)
